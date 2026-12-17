@@ -164,6 +164,71 @@
         </Authors>
     </Manifest>
     <Manifest>
+    <!-- REQUIRED: Current mod installers use this as the foldername the mod is stored in, inside the game files -->
+    <Name>TestName</Name>
+    <!-- OPTIONAL: SO FAR UNUSED: Name that could be used for display, like in mod installers, where <Name> can be used as a sort of ID -->
+    <DisplayName>Test Name</DisplayName>
+    <!-- REQUIRED: Used in mod installers -->
+    <Description>Test description</Description>
+    <!-- REQUIRED: Used for update checks -->
+    <Version>0.0.0.0</Version>
+    <!-- REQUIRED: Either `Links` OR `Link`, not both, not neither. SHA256 is the sha256 of the actual file that is downloaded -->
+    <Links>
+        <Linux SHA256="0000000000000000000000000000000000000000000000000000000000000000"><![CDATA[https://linux.link]]></Linux>
+        <Mac SHA256="0000000000000000000000000000000000000000000000000000000000000000"><![CDATA[https://mac.link]]></Mac>
+        <Windows SHA256="0000000000000000000000000000000000000000000000000000000000000000"><![CDATA[https://windows.link]]></Windows>
+    </Links>
+    <Link SHA256="0000000000000000000000000000000000000000000000000000000000000000"><![CDATA[https://multiplatform.link]]></Link>
+    <!-- REQUIRED: at minimum `<Dependencies />`, but if needed with one or more mod's names in it. Here are some Library mods as examples -->
+    <Dependencies>
+        <Dependency>FrogCore</Dependency>
+        <Dependency>HKMirror</Dependency>
+        <Dependency>MagicUI</Dependency>
+        <Dependency>Osmi</Dependency>
+        <Dependency>Satchel</Dependency>
+        <Dependency>SFCore</Dependency>
+        <Dependency>Vasi</Dependency>
+        <Dependency>WeaverCore</Dependency>
+    </Dependencies>
+    <!-- REQUIRED: where can the code for the mod be found? -->
+    <Repository>
+        <![CDATA[https://github.com/user/repo]]>
+    </Repository>
+    <!-- OPTIONAL: where can the contents of the readme be directly read from? -->
+    <ReadMe>
+        <![CDATA[https://github.com/user/repo/raw/refs/heads/main/ReadMe.md]]>
+    </ReadMe>
+    <!-- OPTIONAL: where should issues with the mod be reported? -->
+    <Issues>
+        <![CDATA[https://github.com/user/repo/issues]]>
+    </Issues>
+    <!-- OPTIONAL: Optional dependencies can be listed here. For when the mod has special interactions with other mods. Here are some examples -->
+    <Integrations>
+        <Integration>DebugMod</Integration>
+        <Integration>MultiWorld</Integration>
+        <Integration>Randomizer 4</Integration>
+    </Integrations>
+    <!-- OPTIONAL: How would the mod be described with a set of Tags? Any combination of the following: -->
+    <Tags>
+        <Tag>Accessibility</Tag>
+        <Tag>Boss</Tag>
+        <Tag>Charm</Tag>
+        <Tag>Cosmetic</Tag>
+        <Tag>Expansion</Tag>
+        <Tag>Gameplay</Tag>
+        <Tag>Joke</Tag>
+        <Tag>Library</Tag>
+        <Tag>LLM-Assisted</Tag>
+        <Tag>Optimization</Tag>
+        <Tag>Utility</Tag>
+    </Tags>
+    <!-- OPTIONAL: Who made the mod or was part in creating it? -->
+    <Authors>
+        <Author>Main author</Author>
+        <Author>Second person</Author>
+    </Authors>
+    </Manifest>
+    <Manifest>
         <Name>BadApple</Name>
         <DisplayName>Bad Apple!!</DisplayName>
         <Description>Plays the Bad Apple!! shadow-art music video on a loop over the whole game. You can only see the game through the inside of the silhouettes. Purely visual, with optional music, background and size settings.</Description>
